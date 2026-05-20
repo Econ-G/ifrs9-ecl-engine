@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+pyarrow
+fredapi
+requests
+jupyter
+nbconvert
+python-dateutil
+reportlab

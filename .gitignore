@@ -1,0 +1,25 @@
+# Data — raw and processed (size + license; users regenerate via data_ingest.py)
+data/raw/
+data/processed/
+*.parquet
+
+# Allow CSVs only outside data/ (the raw Fannie Mae files are massive)
+data/**/*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.env
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Tooling / local
+.claude/
+.vscode/
+.idea/
+
+# Keep reports/ — committee pack and figures are the showcase artefacts
+# (Do NOT gitignore reports/*.pdf — they are intentionally tracked)
